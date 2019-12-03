@@ -1,6 +1,4 @@
-# Installation
-
-- **Install AllThingsTalk WiFi SDK:**  
+- **To Install AllThingsTalk WiFi SDK:**  
     - In Arduino IDE, go to *Tools* > *Manage Libraries*
     - Search for and download "**AllThingsTalk WiFi SDK**" by AllThingsTalk
 - **Install Dependencies:**  
