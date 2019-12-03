@@ -1,5 +1,3 @@
-# Sending Data
-
 You can send data to AllThingsTalk in 3 different ways using the library.  
 Let’s check them out.
 
