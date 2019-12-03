@@ -1,4 +1,3 @@
-# Receiving data
 ## Actuation Callbacks
 
 Actuation Callbacks call your functions once a message arrives from your AllThingsTalk Maker to your device on a specified asset.  
