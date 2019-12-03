@@ -1,5 +1,3 @@
-# Connecting
-
 The library takes care about initialization and maintaining WiFi and connection towards AllThingsTalk.
 
 ## Defining Credentials
